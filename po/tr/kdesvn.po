@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kdesvn\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-11-26 18:26+0300\n"
+"PO-Revision-Date: 2026-12-05 21:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -3160,7 +3160,7 @@ msgid ""
 "hidden from log and statistics"
 msgstr ""
 "Bu, günlüklerden ve istatistiklerden gizlenmesi için bir günlük girdisinin "
-"hangi sözcükleri/alt sözcükleri içermesi gerektiğini söyleyen listedir"
+"hangi sözcükleri/alt dizgeleri içermesi gerektiğini söyleyen listedir."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/svnfrontend/database/dbsettings.ui:98
@@ -3372,9 +3372,9 @@ msgid ""
 "The string must contain <b>%BUGID%</b> which gets replaced with the bug "
 "issue number."
 msgstr ""
-"Bir sorun numarası girildiğinde günlük iletisine eklenmesi gereken karakter "
-"dizisi. Dizge hata sorun numarasıyla değiştirilecek olan <b>%BUGID%</b> "
-"değerini içermelidir."
+"Bir sorun numarası girildiğinde günlük iletisine eklenmesi gereken dizge. "
+"Dizge, hata sorun numarasıyla değiştirilecek olan <b>%BUGID%</b> değerini "
+"içermelidir."
 
 #: src/svnfrontend/editpropsdlg.cpp:116
 #, kde-format

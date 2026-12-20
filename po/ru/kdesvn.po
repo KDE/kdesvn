@@ -13,8 +13,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-02-15 20:37+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -2207,7 +2207,7 @@ msgstr ""
 #: src/settings/polling_settings.ui:11
 #, kde-format
 msgid "Check modified items every"
-msgstr "Проверять измененные элементы каждые"
+msgstr "Проверять изменённые элементы каждые"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -2223,7 +2223,7 @@ msgid ""
 "If set check for updates on working copy when network is enabled on regular "
 "base"
 msgstr ""
-"Установлена ли проверка обновленийна рабочей копии, когда сеть отключена на "
+"Установлена ли проверка обновлений на рабочей копии, когда сеть отключена на "
 "постоянной основе"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_poll_updates)
@@ -2278,13 +2278,13 @@ msgstr "Цвет переименованных элементов:"
 #: src/settings/revisiontree_settings.ui:103
 #, kde-format
 msgid "Color for modified items:"
-msgstr "Цвет измененных элементов:"
+msgstr "Цвет изменённых элементов:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: src/settings/revisiontree_settings.ui:136
 #, kde-format
 msgid "Color for deleted items:"
-msgstr "Цвет удаленных элементов:"
+msgstr "Цвет удалённых элементов:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_fill_cache_on_tree)
 #: src/settings/revisiontree_settings.ui:175
@@ -3509,7 +3509,7 @@ msgstr "Значение свойства:"
 #, kde-format
 msgid "Click for short info about pre-defined property name"
 msgstr ""
-"Нажмите для получения краткой информации о предопределенном имени параметра"
+"Нажмите для получения краткой информации о предопределённом имени параметра"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, CheckoutInfo)
 #: src/svnfrontend/fronthelpers/checkoutinfo.ui:14
@@ -3595,7 +3595,7 @@ msgstr ""
 #: src/svnfrontend/propertiesdlg.cpp:111 src/svnfrontend/propertiesdlg.cpp:162
 #, kde-format
 msgid "Protected property"
-msgstr "Защищенное свойство"
+msgstr "Защищённое свойство"
 
 #: src/svnfrontend/fronthelpers/propertylist.cpp:109
 #: src/svnfrontend/propertiesdlg.cpp:115 src/svnfrontend/propertiesdlg.cpp:166
@@ -3723,7 +3723,7 @@ msgstr "Пожалуйте, проверьте, что установлен \"do
 #: src/svnfrontend/graphtree/revgraphview.cpp:424
 #, kde-format
 msgid "Deleted at revision %1"
-msgstr "Удален в %1-й правке"
+msgstr "Удалён в %1-й правке"
 
 #: src/svnfrontend/graphtree/revgraphview.cpp:427
 #, kde-format
@@ -3743,12 +3743,12 @@ msgstr "Переименован в %1 на %2 ревизии"
 #: src/svnfrontend/graphtree/revgraphview.cpp:437
 #, kde-format
 msgid "Modified at revision %1"
-msgstr "Изменен на %1 ревизии"
+msgstr "Изменён на %1 ревизии"
 
 #: src/svnfrontend/graphtree/revgraphview.cpp:440
 #, kde-format
 msgid "Replaced at revision %1"
-msgstr "Перемещен в ревизию %1"
+msgstr "Перемещён в ревизию %1"
 
 #: src/svnfrontend/graphtree/revgraphview.cpp:443
 #, kde-format
@@ -4194,7 +4194,7 @@ msgstr "Показать исходный код ревизии..."
 #: src/svnfrontend/maintreewidget.cpp:608
 #, kde-format
 msgid "Output the content of specified files or URLs at specific revision."
-msgstr "Вывод содержимого указанных файлов или адресов в указанныю ревизию."
+msgstr "Вывод содержимого указанных файлов или адресов в указанную ревизию."
 
 #: src/svnfrontend/maintreewidget.cpp:612
 #, kde-format
@@ -4286,7 +4286,7 @@ msgid ""
 "operations, etc."
 msgstr ""
 "Рекурсивно очистить рабочую копию, удаляя блокировки, возобновляя "
-"незавершенные операции и т.д."
+"незавершённые операции и т.д."
 
 #: src/svnfrontend/maintreewidget.cpp:680
 #, kde-format
@@ -4306,7 +4306,7 @@ msgstr "Добавить выбранные файлы/папки"
 #: src/svnfrontend/maintreewidget.cpp:695
 #, kde-format
 msgid "Adding selected files and/or directories to repository"
-msgstr "Добавляем выбранные файлы и/или каталоги в репозитороий"
+msgstr "Добавляем выбранные файлы и/или каталоги в репозиторий"
 
 #: src/svnfrontend/maintreewidget.cpp:698
 #, kde-format
@@ -4319,7 +4319,7 @@ msgid ""
 "Adding selected files and/or directories to repository and all subitems of "
 "folders"
 msgstr ""
-"Добавляем выбранные файлы и/или каталоги в репозитороий и все подпункты папок"
+"Добавляем выбранные файлы и/или каталоги в репозиторий и все подпункты папок"
 
 #: src/svnfrontend/maintreewidget.cpp:706
 #, kde-format
@@ -4798,13 +4798,13 @@ msgstr "Игнорировать предков"
 #: src/svnfrontend/merge_dlg.ui:113
 #, kde-format
 msgid "Force delete on modified/unversioned items"
-msgstr "Принудительное удаление измененных/неверсированных элементов"
+msgstr "Принудительное удаление изменённых/неверсированных элементов"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_Reintegrate)
 #: src/svnfrontend/merge_dlg.ui:126
 #, kde-format
 msgid "lump-merge all of source URL's unmerged changes"
-msgstr "одновременное слияние всех необъедененных изменений в URL источника"
+msgstr "одновременное слияние всех необъединённых изменений в URL источника"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_Reintegrate)
 #: src/svnfrontend/merge_dlg.ui:132
@@ -5635,7 +5635,7 @@ msgstr "Добавлен локально"
 #: src/svnfrontend/svnitem.cpp:427
 #, kde-format
 msgid "Missing"
-msgstr "Отстутствует"
+msgstr "Отсутствует"
 
 #: src/svnfrontend/svnitem.cpp:433
 #, kde-format
